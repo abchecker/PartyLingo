@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "PartyLingo",
+    "Name": "PartyLingo",
+    "InternalName": "PartyLingo",
+    "AssemblyVersion": "0.3.0.0",
+    "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT or OpenRouter Free. /partylingo main opens chat. /partylingo native restores the game chat.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Tabbed DMs and multilingual chat",
+    "AcceptsFeedback": false,
+    "Tags": [
+      "chat",
+      "translation",
+      "messenger",
+      "roleplay"
+    ],
+    "RepoUrl": "https://github.com/abchecker/PartyLingo",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798546015,
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip"
+  }
+]
