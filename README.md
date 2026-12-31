@@ -1,57 +1,98 @@
-# PartyLingo
+# 🌍 PartyLingo – Installation Guide
 
-Multilingual chat for FFXIV on Windows x64 with Dalamud API 15. The plugin includes channel tabs, a private inbox, a separate Party window and optional translation into your preferred language. The interface is in English.
+**Version 0.4.0.29** · FFXIV · Windows x64 · Dalamud API 15
+
+PartyLingo brings multilingual chat, a private inbox, a separate Party window and customizable channel tabs to FFXIV. The interface is in English.
 
 [Square Enix prohibits third-party tools](https://na.finalfantasyxiv.com/lodestone/topics/detail/36c4d699763603fadd2e61482b0c5d56cb2e4547). Using this unofficial plugin can put your game account at risk.
 
 ## Install
 
-Copy this repository URL into Dalamud.
+### 1. Add the repository
+
+Open `/xlsettings` and go to **Experimental → Custom Plugin Repositories**. Paste this URL into the empty field.
 
 ```text
 https://raw.githubusercontent.com/abchecker/PartyLingo/main/repo.json
 ```
 
-1. If you previously installed the ZIP manually, disable the PartyLingo dev plugin in `/xlplugins`. Remove its DLL entry from **Dev Plugin Locations** in `/xlsettings` and save. Avoid loading two copies.
-2. Open `/xlsettings` and go to **Experimental → Custom Plugin Repositories**.
-3. Paste the URL above into the empty repository field, click **+**, make sure the new entry is checked and click **Save**.
-4. Open `/xlplugins`, search **All Plugins** for **PartyLingo**, click **Install** and make sure the plugin is enabled. If it is missing, reopen the installer and check that your Dalamud version supports API 15.
+Click **+**, check the new entry and click **Save**.
 
-## Automatic updates
+### 2. Install PartyLingo
 
-Keep the repository enabled. In `/xlplugins`, right-click the installed **PartyLingo** entry and select **Always auto-update**. Check **Auto-Updates** in `/xlsettings` for your global policy and per-plugin overrides.
+If you installed a ZIP manually, back up your settings privately, disable the dev plugin in `/xlplugins` and remove its DLL from **Dev Plugin Locations** in `/xlsettings`. Keep only one copy enabled.
 
-**Only notify me of new updates** and **Auto-update main repository plugins** can prevent automatic installation from this custom repository. **Auto-update all plugins** includes every enabled third-party repository, so choose it only if you trust all of them. Save your settings.
+1. Type `/xlplugins` in-game.
+2. Under **All Plugins**, search for **PartyLingo**.
+3. Click **Install** and make sure the plugin is enabled.
+4. Right-click **PartyLingo** and select **Always auto-update**.
 
-Dalamud installs eligible updates at startup. While playing, use the update button in `/xlplugins` to install a new version immediately when available. Future versions appear when the publisher updates this repository's manifest. You only need to add the URL once.
+Already installed through this repository? Use the update button in `/xlplugins`. You only need to add the repository once.
 
-## First use
+### 3. Choose your translation provider
 
-1. Open `/partylingo` and choose a translation provider. Use your own eligible ChatGPT account, OpenRouter Free or Microsoft Azure Translator. Sign-in, model access and quotas depend on the provider. Azure requires your own key and can incur charges.
-2. Choose your reading language and channels. Keep **Preview before sending** on until you are comfortable with translations. Check the recipient and message before confirming.
-3. Try `/partylingo demo`. It cannot send messages to players. With a provider connected it can make real translation requests.
+Type `/partylingo` and choose a provider.
 
-## Optional Link to Host
+| Provider | What you need |
+| --- | --- |
+| **ChatGPT** | Your own eligible ChatGPT plan |
+| **OpenRouter Free** | Your own OpenRouter account for free models, subject to availability and limits |
+| **Microsoft Azure** | Your Azure Translator key and region. Charges may apply. |
+| **Link to Host** | A one-time code from your own host. No separate ChatGPT sign-in on the linked PC. |
 
-Only use this on your own devices with a host you control. The host software and credentials are not part of this download. Existing paired devices do not need a new code.
+Choose your reading language and channels. Keep **Preview before sending** enabled while getting started. Check the recipient, translation and meaning before you send.
 
-1. With your host online, open the private control panel. Add a device, give it a unique name and generate a code.
-2. Select **Link to Host** in PartyLingo. You can customize your reading language and channels before connecting.
-3. Paste the 16 digits and click **Connect**. No invitation file or second confirmation is needed. Check the device name in your panel.
+### 4. Link to Host (optional)
 
-Treat the code like a password. The first device to redeem it receives access. It expires after five minutes or five incorrect entries. Generating a new code replaces the previous one. Cancel unused codes and block unexpected devices immediately. Pairing contacts the host's online service and saves a protected credential under the current Windows user.
+Use this option only on your own devices with a host you control. Already linked? Your existing connection carries over.
 
-OpenRouter Free can be connected before or after linking. Backup is optional and needs explicit consent on each device. When the relay reports the host offline, a red banner opens translation settings. Without backup you can review and send your original text. Amber indicates free backup is active. Translated drafts require confirmation during backup. PartyLingo checks for reconnection automatically.
+1. With your host online, open its private **Control Panel**.
+2. Add a device, give it a unique name and generate a **16-digit code**.
+3. On the other PC, open `/partylingo` and select **Link to Host**.
+4. If you want to change your defaults, select **Customize language and channels**.
+5. Paste the code and click **Connect**. Check that the device appears under the name you chose.
 
-## Controls and privacy
+No invitation file or second approval is required. The host software and credentials are separate from the public download.
 
-- `/partylingo main` opens chat. `/partylingo native` restores native chat. Use `/xlplugins` to update manually.
+> **Keep the code private.** The first device to redeem it gets access. The code works once and expires after five minutes or five incorrect attempts. Generating another code replaces the previous one. Cancel unused codes and block any device you do not recognize.
+
+### 5. Set up free backup translation (recommended)
+
+You can connect OpenRouter Free before or after linking. **Enable backup separately on each PC** where you want it.
+
+1. Open **Link to Host** and find **When Main is offline**.
+2. If needed, click **Sign in to OpenRouter for backup** and finish signing in through your browser.
+3. Select **I agree to use OpenRouter Free on this PC**. You can turn it off later with **Disable backup**.
+
+| Host status | What happens |
+| --- | --- |
+| 🟢 Online | PartyLingo uses your host and reconnects automatically when it comes back. |
+| 🟠 Offline with backup active | OpenRouter Free translates the current message or draft. Review each translated reply before sending. |
+| 🔴 Connection lost without a working backup | Chat stays in the original language. Click the red banner in **General** to open settings. You can review and send the original text. |
+
+Backup starts when the relay reports the host offline. It does not bypass a pause, block or usage limit.
+
+## 💬 Useful commands
+
+| Command | Function |
+| --- | --- |
+| `/partylingo` | Open settings |
+| `/partylingo main` | Open the main chat window |
+| `/partylingo demo` | Test translation without sending anything to players. A connected provider may use a real request. |
+| `/partylingo native` | Restore the original game chat |
+
+## 🔄 Automatic updates
+
+Keep the repository enabled and check **Auto-Updates** in `/xlsettings`. Choose **Always auto-update** for PartyLingo if you want updates from this repository at startup. You do not need to enable automatic updates for every third-party plugin.
+
+## Privacy
+
 - Selected messages, drafts and recent conversation context can be sent to the chosen provider. Linked devices route translations through the paired host, which can read that text and send it to its AI provider. Name masking is partial. Avoid sensitive content.
 - Free backup sends the current message or draft without conversation history. It requests zero-price routing and excludes providers that declare data collection. Availability and rate limits vary. The regular OpenRouter mode may use providers that retain text.
 - Optional chat history and account credentials are stored locally under the current Windows user. Settings can include personal information. Do not share your configuration folder.
-- If you previously installed a dev build, keep a private backup of your settings before switching. Install only one copy.
 
 ## Manual download
 
-[Download the latest release](https://github.com/abchecker/PartyLingo/releases/latest) if you need the ZIP. Manual dev installations do not receive repository updates. Dependency notices are included in the archive.
+[GitHub repository](https://github.com/abchecker/PartyLingo) · [Latest release](https://github.com/abchecker/PartyLingo/releases/latest)
 
+Manual ZIP installations do not receive repository updates. Dependency notices are included in the archive.
