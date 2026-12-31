@@ -3,7 +3,7 @@
     "Author": "PartyLingo",
     "Name": "PartyLingo",
     "InternalName": "PartyLingo",
-    "AssemblyVersion": "0.4.0.39",
+    "AssemblyVersion": "0.4.0.40",
     "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT, OpenRouter Free, Microsoft Azure Translator or an optional private Link to Host. /partylingo main opens chat. /partylingo native restores the game chat.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,13 +19,13 @@
       "messenger",
       "roleplay"
     ],
-    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.40/PartyLingo-0.4.0.40-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.40/PartyLingo-0.4.0.40-win-x64.zip",
     "RepoUrl": "https://github.com/abchecker/PartyLingo",
-    "LastUpdate": 1798732168,
+    "LastUpdate": 1798733192,
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
-    "Changelog": "PartyLingo opens its chat after setup and shows where to read translations. Choose Open DMs for private messages. Your game chat settings and existing device links stay intact. Use /partylingo main to reopen chat anytime.",
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.40/PartyLingo-0.4.0.40-win-x64.zip",
+    "Changelog": "PartyLingo opens its chat with a one-time tip for existing users after updating. Click Got it or Open DMs to dismiss it permanently on this profile. Device links and translation settings are preserved.",
     "IsTestingExclusive": false
   }
 ]

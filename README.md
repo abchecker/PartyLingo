@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.39** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.40** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -8,7 +8,7 @@ PartyLingo translates FFXIV chat as you play. Read messages in your preferred la
 
 > **Already installed?** Update PartyLingo in `/xlplugins`. Existing links carry over.
 >
-> **Where are my translations?** After setup, PartyLingo opens its own chat window. FFXIV chat still shows the original messages. Click **Got it** to dismiss the tip or **Open DMs** to read private messages. If you close the window, type `/partylingo main` to reopen it.
+> **Where are my translations?** PartyLingo opens its own window after setup. If you already use PartyLingo, the window opens with this tip the first time you log in after updating. If you update while logged in, it opens when the plugin loads. FFXIV chat still shows the original messages. Click **Got it** to dismiss the tip permanently on this profile. **Open DMs** also dismisses it and opens your inbox. If you close the window, type `/partylingo main` to reopen it.
 
 > **Have a 16-digit code?** Type `/partylingo link`, choose **Read in**, paste the code and click **Connect**. New DMs, Party, Say and Free Company messages will be translated automatically. Only link to a host you control. Your host can read the text you send for translation.
 
@@ -118,7 +118,7 @@ Backup starts when the relay reports the host offline. It does not bypass a paus
 
 ## 🔄 Automatic updates
 
-Keep the repository enabled and check **Auto-Updates** in `/xlsettings`. Choose **Always auto-update** for PartyLingo if you want updates from this repository at startup. You do not need to enable automatic updates for every third-party plugin.
+Updating keeps your device linked. No new code is needed. Keep the repository enabled and check **Auto-Updates** in `/xlsettings`. Right-click PartyLingo in the plugin list and choose **Always auto-update** if you want updates from this repository at startup. You do not need to enable automatic updates for every third-party plugin.
 
 ## Privacy
 
