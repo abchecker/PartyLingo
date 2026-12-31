@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.40** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.41** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -8,9 +8,15 @@ PartyLingo translates FFXIV chat as you play. Read messages in your preferred la
 
 > **Already installed?** Update PartyLingo in `/xlplugins`. Existing links carry over.
 >
-> **Where are my translations?** PartyLingo opens its own window after setup. If you already use PartyLingo, the window opens with this tip the first time you log in after updating. If you update while logged in, it opens when the plugin loads. FFXIV chat still shows the original messages. Click **Got it** to dismiss the tip permanently on this profile. **Open DMs** also dismisses it and opens your inbox. If you close the window, type `/partylingo main` to reopen it.
+> **Where are my translations?** PartyLingo opens its own window after setup. Existing users see the tip on login or plugin load unless they already dismissed it. FFXIV chat still shows the original messages. Click **Got it** to dismiss the tip permanently on this profile. **Open DMs** also dismisses it and opens your inbox. If you close the window, type `/partylingo main` to reopen it.
 
 > **Have a 16-digit code?** Type `/partylingo link`, choose **Read in**, paste the code and click **Connect**. New DMs, Party, Say and Free Company messages will be translated automatically. Only link to a host you control. Your host can read the text you send for translation.
+
+## What's new in 0.4.0.41
+
+AI translation now asks for clearer grammar in both directions while preserving the speaker's tone, uncertainty and intent. When context is enabled, PartyLingo uses anonymous speaker labels to connect a message to earlier remarks by the same person, even when two players share a name on different worlds. Messages marked as undelivered are excluded from translation context.
+
+For example, after someone mentions fishing, "still by the bank" can refer to the riverbank. Context helps with wording, but a translation can still be wrong. This update uses the existing history limits and does not train a personal model. Linked devices use their host's translation instructions. Azure Translator is unchanged.
 
 ## ✨ What you can do with PartyLingo
 
