@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.38** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.39** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -8,6 +8,8 @@ PartyLingo translates FFXIV chat as you play. Read messages in your preferred la
 
 > **Already installed?** Update PartyLingo in `/xlplugins`. Existing links carry over.
 >
+> **Where are my translations?** After setup, PartyLingo opens its own chat window. FFXIV chat still shows the original messages. Click **Got it** to dismiss the tip or **Open DMs** to read private messages. If you close the window, type `/partylingo main` to reopen it.
+
 > **Have a 16-digit code?** Type `/partylingo link`, choose **Read in**, paste the code and click **Connect**. New DMs, Party, Say and Free Company messages will be translated automatically. Only link to a host you control. Your host can read the text you send for translation.
 
 ## ✨ What you can do with PartyLingo
@@ -79,8 +81,8 @@ Choose your reading language and channels. Keep **Preview before sending** enabl
 
 1. Type `/partylingo link` in the game chat. You can also open `/partylingo` and click **Link to Host** at the top of the left sidebar. The shortcut works even when translation is off.
 2. Choose your reading language under **Read in**. Paste the code into **16 digits** and click **Connect**. This enables translation and switches the PC to your host. No invitation file or separate ChatGPT sign-in is needed.
-3. Look for **Connected to Main**. Check the device name in your Control Panel.
-4. Open `/partylingo main` to read translations in PartyLingo. The original FFXIV chat still shows the original messages.
+3. Once connected, read new translations in the PartyLingo window that opens automatically.
+4. To check your connection later, type `/partylingo link` and look for **Connected to Main**.
 
 **What gets translated?** Quick setup enables automatic translation of new **DMs, Party, Say and Free Company** messages. These channels use your chosen language, replacing their previous language overrides and original-language exceptions. Selected messages, drafts and recent context pass through your host to OpenAI. To change these settings later, open **2 Languages** or **3 Channels**. The **Read** column controls incoming translation.
 

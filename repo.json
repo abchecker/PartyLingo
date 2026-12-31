@@ -3,7 +3,7 @@
     "Author": "PartyLingo",
     "Name": "PartyLingo",
     "InternalName": "PartyLingo",
-    "AssemblyVersion": "0.4.0.38",
+    "AssemblyVersion": "0.4.0.39",
     "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT, OpenRouter Free, Microsoft Azure Translator or an optional private Link to Host. /partylingo main opens chat. /partylingo native restores the game chat.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,13 +19,13 @@
       "messenger",
       "roleplay"
     ],
-    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.38/PartyLingo-0.4.0.38-win-x64.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.38/PartyLingo-0.4.0.38-win-x64.zip",
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
     "RepoUrl": "https://github.com/abchecker/PartyLingo",
-    "LastUpdate": 1798731409,
+    "LastUpdate": 1798732168,
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.38/PartyLingo-0.4.0.38-win-x64.zip",
-    "Changelog": "New Link to Host setup translates incoming DMs, Party, Say and Free Company messages by default. Choose Read in, enter the code and connect. Already linked? Type /partylingo link, choose your language and click Enable DM, Party, Say & FC. No new code needed.",
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.39/PartyLingo-0.4.0.39-win-x64.zip",
+    "Changelog": "PartyLingo opens its chat after setup and shows where to read translations. Choose Open DMs for private messages. Your game chat settings and existing device links stay intact. Use /partylingo main to reopen chat anytime.",
     "IsTestingExclusive": false
   }
 ]
