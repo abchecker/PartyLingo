@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.30** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.31** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -59,7 +59,7 @@ Type `/partylingo` and choose a provider.
 
 Choose your reading language and channels. Keep **Preview before sending** enabled while getting started. Check the recipient, translation and meaning before you send.
 
-> **When translation is off or paused in Control Panel, pressing Enter sends your original text immediately**, even with translation preview enabled. Look for **As typed** next to the message box. If the host connection is lost without backup, PartyLingo still asks before sending the original.
+> **When translation is off or paused in Control Panel, pressing Enter sends your original text immediately**, even with translation preview enabled. Channels set to **As typed** also send immediately. If the game rejects your input before sending, the draft stays editable. Standalone punctuation like `>` and `<3` is supported. If the host connection is lost without backup, PartyLingo still asks before sending the original.
 
 ### 4. Link to Host (optional)
 
