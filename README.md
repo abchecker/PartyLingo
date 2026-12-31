@@ -33,7 +33,13 @@ Dalamud installs eligible updates at startup. While playing, use the update butt
 
 ## Optional Link to Host
 
-Only use a trusted host you control on your own devices. This download includes no host, invitation or credentials. If you have a private invitation, select **Link to Host**, import the local link.device file and follow the setup wizard. Verify the pairing ID before approving, enter the one-time code and name the device on your host. Keep the invitation private.
+Only use this on your own devices with a host you control. The host software and credentials are not part of this download. Existing paired devices do not need a new code.
+
+1. With your host online, open the private control panel. Add a device, give it a unique name and generate a code.
+2. Select **Link to Host** in PartyLingo. You can customize your reading language and channels before connecting.
+3. Paste the 16 digits and click **Connect**. No invitation file or second confirmation is needed. Check the device name in your panel.
+
+Treat the code like a password. The first device to redeem it receives access. It expires after five minutes or five incorrect entries. Generating a new code replaces the previous one. Cancel unused codes and block unexpected devices immediately. Pairing contacts the host's online service and saves a protected credential under the current Windows user.
 
 OpenRouter Free can be connected before or after linking. Backup is optional and needs explicit consent on each device. When the relay reports the host offline, a red banner opens translation settings. Without backup you can review and send your original text. Amber indicates free backup is active. Translated drafts require confirmation during backup. PartyLingo checks for reconnection automatically.
 
@@ -48,3 +54,4 @@ OpenRouter Free can be connected before or after linking. Backup is optional and
 ## Manual download
 
 [Download the latest release](https://github.com/abchecker/PartyLingo/releases/latest) if you need the ZIP. Manual dev installations do not receive repository updates. Dependency notices are included in the archive.
+
