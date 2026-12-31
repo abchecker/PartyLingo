@@ -3,7 +3,7 @@
     "Author": "PartyLingo",
     "Name": "PartyLingo",
     "InternalName": "PartyLingo",
-    "AssemblyVersion": "0.4.0.29",
+    "AssemblyVersion": "0.4.0.30",
     "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT, OpenRouter Free, Microsoft Azure Translator or an optional private Link to Host. /partylingo main opens chat. /partylingo native restores the game chat.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,13 +19,13 @@
       "messenger",
       "roleplay"
     ],
-    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.29/PartyLingo-0.4.0.29-win-x64.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.29/PartyLingo-0.4.0.29-win-x64.zip",
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.30/PartyLingo-0.4.0.30-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.30/PartyLingo-0.4.0.30-win-x64.zip",
     "RepoUrl": "https://github.com/abchecker/PartyLingo",
-    "LastUpdate": 1798720096,
+    "LastUpdate": 1798723145,
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.29/PartyLingo-0.4.0.29-win-x64.zip",
-    "Changelog": "Link to Host with one 16-digit code. No invitation file required. Existing device connections are preserved.",
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.30/PartyLingo-0.4.0.30-win-x64.zip",
+    "Changelog": "When you turn translation off or pause it in Control Panel, Enter sends the original text immediately without translation or preview. This applies to General, FC, Party and direct messages. Connection errors still protect unsent drafts.",
     "IsTestingExclusive": false
   }
 ]
