@@ -1,8 +1,25 @@
-# 🌍 PartyLingo – Installation Guide
+# 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.29** · FFXIV · Windows x64 · Dalamud API 15
+**Version 0.4.0.29** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
-PartyLingo brings multilingual chat, a private inbox, a separate Party window and customizable channel tabs to FFXIV. The interface is in English.
+PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
+
+[Jump to installation](#install) · [Privacy](#privacy)
+
+## ✨ What you can do with PartyLingo
+
+- **Translate the channels you choose.** Turn on automatic translation for Party and private Tells while keeping other channels in their original language.
+- **Follow the conversation.** AI translation can use recent messages to interpret short replies, slang and jokes. Choose which languages you already understand to keep them untranslated.
+- **Give your character a voice.** Choose Natural, Friendly, Flirt, Posh, Strong or Stoic for outgoing AI translations. Try Posh for a formal introduction or Stoic for a terse reply.
+- **Keep conversations organized.** Use a private inbox, a separate Party window and customizable channel tabs. Pin windows and adjust transparency to fit your HUD.
+- **Notice when someone interacts with you.** Get alerts when another player targets you or directs an emote at you. Check the activity log if you missed it.
+- **Remember the little things.** Save likes, dislikes, wishes and dreams in local RP profiles. When a friend mentions a mount they want, you can save the idea for their next nameday.
+
+## 🔌 Choose how you translate
+
+Use your own **ChatGPT** plan, **OpenRouter Free** account or **Microsoft Azure Translator** key. If you play on multiple PCs, **Link to Host** lets you pair another computer with a one-time code. You can also enable free backup translation on each linked PC.
+
+Optional chat history stays on your computer. Translation sends selected text to your provider or paired host. See [Privacy](#privacy) for details.
 
 [Square Enix prohibits third-party tools](https://na.finalfantasyxiv.com/lodestone/topics/detail/36c4d699763603fadd2e61482b0c5d56cb2e4547). Using this unofficial plugin can put your game account at risk.
 
