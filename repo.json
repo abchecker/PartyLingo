@@ -3,8 +3,8 @@
     "Author": "PartyLingo",
     "Name": "PartyLingo",
     "InternalName": "PartyLingo",
-    "AssemblyVersion": "0.3.0.0",
-    "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT or OpenRouter Free. /partylingo main opens chat. /partylingo native restores the game chat.",
+    "AssemblyVersion": "0.4.0.28",
+    "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT, OpenRouter Free, Microsoft Azure Translator or an optional private Link to Host. /partylingo main opens chat. /partylingo native restores the game chat.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -19,12 +19,13 @@
       "messenger",
       "roleplay"
     ],
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.28/PartyLingo-0.4.0.28-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.28/PartyLingo-0.4.0.28-win-x64.zip",
     "RepoUrl": "https://github.com/abchecker/PartyLingo",
+    "LastUpdate": 1798719304,
     "IsHide": false,
-    "IsTestingExclusive": false,
-    "LastUpdate": 1798546015,
-    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.3.0.0/PartyLingo-0.3.0.0-win-x64.zip"
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.28/PartyLingo-0.4.0.28-win-x64.zip",
+    "Changelog": "Optional Link to Host with per-device OpenRouter Free backup, Microsoft Azure Translator, activity history, chat window controls and translation improvements.",
+    "IsTestingExclusive": false
   }
 ]

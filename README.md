@@ -1,6 +1,6 @@
 # PartyLingo
 
-Multilingual chat for FFXIV on Windows x64 with Dalamud API 15. The plugin includes channel tabs, a private inbox, a separate Party window and optional translation into English or Lithuanian. The interface is in English.
+Multilingual chat for FFXIV on Windows x64 with Dalamud API 15. The plugin includes channel tabs, a private inbox, a separate Party window and optional translation into your preferred language. The interface is in English.
 
 [Square Enix prohibits third-party tools](https://na.finalfantasyxiv.com/lodestone/topics/detail/36c4d699763603fadd2e61482b0c5d56cb2e4547). Using this unofficial plugin can put your game account at risk.
 
@@ -27,19 +27,24 @@ Dalamud installs eligible updates at startup. While playing, use the update butt
 
 ## First use
 
-1. Type `/partylingo`. Select **Continue with ChatGPT** to connect your own eligible plan, or select **OpenRouter Free** and authorize your own OpenRouter account. No credentials are bundled. Provider eligibility, quotas and model availability apply.
-2. Run `/partylingo demo`. The demo cannot send to other players. When signed in, it uses a real translation request. Offline, it shows a sample response.
-3. In **Settings**, enable incoming translation only for the channels you want. Select English or Lithuanian under **Read in**. Leave **Preview before sending** enabled and check the recipient, translation and meaning. **YES** sends and **NO** returns to editing.
+1. Open `/partylingo` and choose a translation provider. Use your own eligible ChatGPT account, OpenRouter Free or Microsoft Azure Translator. Sign-in, model access and quotas depend on the provider. Azure requires your own key and can incur charges.
+2. Choose your reading language and channels. Keep **Preview before sending** on until you are comfortable with translations. Check the recipient and message before confirming.
+3. Try `/partylingo demo`. It cannot send messages to players. With a provider connected it can make real translation requests.
+
+## Optional Link to Host
+
+Only use a trusted host you control on your own devices. This download includes no host, invitation or credentials. If you have a private invitation, select **Link to Host**, import the local link.device file and follow the setup wizard. Verify the pairing ID before approving, enter the one-time code and name the device on your host. Keep the invitation private.
+
+OpenRouter Free can be connected before or after linking. Backup is optional and needs explicit consent on each device. When the relay reports the host offline, a red banner opens translation settings. Without backup you can review and send your original text. Amber indicates free backup is active. Translated drafts require confirmation during backup. PartyLingo checks for reconnection automatically.
 
 ## Controls and privacy
 
-- `/partylingo main` opens the main window. `/partylingo native` restores the game chat. Right-click a player name in General or Party to open a Tell.
-- Native chat stays visible by default. Automatic incoming translation and saved chat history start off. Private Tells can appear in both the DM window and General.
-- When AI is enabled, submitting a draft sends it to the selected service, even on channels without incoming translation. Selected incoming messages and up to eight recent lines of context can go to the provider and its model hosts. Name masking is partial. Avoid sensitive information. Translation errors are possible.
-- OpenRouter uses free model IDs and zero price limits. Free models can change. The Tools tab controls free model fallback, known languages, reaction filtering, immediate repeats and reply style. Language detection still uses a request.
-- Optional ChatTranslated retry is off by default. Right-click a failed public Say, Shout or Yell badge to use that plugin's provider and billing settings if enabled. No DM history is passed to that plugin.
-- Account files and optional history are protected for the current Windows user in the plugin configuration directory. Preferences and custom style are local plain text. Never share this directory. Sign out of ChatGPT or disconnect OpenRouter before removal. Revoke OpenRouter access in its key settings.
+- `/partylingo main` opens chat. `/partylingo native` restores native chat. Use `/xlplugins` to update manually.
+- Selected messages, drafts and recent conversation context can be sent to the chosen provider. Linked devices route translations through the paired host, which can read that text and send it to its AI provider. Name masking is partial. Avoid sensitive content.
+- Free backup sends the current message or draft without conversation history. It requests zero-price routing and excludes providers that declare data collection. Availability and rate limits vary. The regular OpenRouter mode may use providers that retain text.
+- Optional chat history and account credentials are stored locally under the current Windows user. Settings can include personal information. Do not share your configuration folder.
+- If you previously installed a dev build, keep a private backup of your settings before switching. Install only one copy.
 
 ## Manual download
 
-[Download the latest release](https://github.com/abchecker/PartyLingo/releases/latest) if you need the ZIP. A manual dev installation does not receive repository updates. Dependency license notices are included in the archive.
+[Download the latest release](https://github.com/abchecker/PartyLingo/releases/latest) if you need the ZIP. Manual dev installations do not receive repository updates. Dependency notices are included in the archive.
