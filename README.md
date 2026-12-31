@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.37** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.38** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -8,7 +8,7 @@ PartyLingo translates FFXIV chat as you play. Read messages in your preferred la
 
 > **Already installed?** Update PartyLingo in `/xlplugins`. Existing links carry over.
 >
-> **Have a 16-digit code?** Type `/partylingo link`, paste the code and click **Connect**. Only link to a host you control. Your host can read the text you send for translation.
+> **Have a 16-digit code?** Type `/partylingo link`, choose **Read in**, paste the code and click **Connect**. New DMs, Party, Say and Free Company messages will be translated automatically. Only link to a host you control. Your host can read the text you send for translation.
 
 ## ✨ What you can do with PartyLingo
 
@@ -68,7 +68,7 @@ Choose your reading language and channels. Keep **Preview before sending** enabl
 <a id="link-to-host"></a>
 ### 4. Link to Host (optional)
 
-Already linked? You can keep using the same connection after updating.
+**Already linked?** Your existing settings stay in place after updating. To enable all four channels, type `/partylingo link`, choose your language under **Read in** and click **Enable DM, Party, Say & FC**. You do not need a new code. This keeps your existing reply settings.
 
 **On your host**
 
@@ -78,9 +78,11 @@ Already linked? You can keep using the same connection after updating.
 **On the PC you want to link**
 
 1. Type `/partylingo link` in the game chat. You can also open `/partylingo` and click **Link to Host** at the top of the left sidebar. The shortcut works even when translation is off.
-2. Paste the code into **16 digits** and click **Connect**. This enables translation and switches the PC to your host. No invitation file or separate ChatGPT sign-in is needed.
+2. Choose your reading language under **Read in**. Paste the code into **16 digits** and click **Connect**. This enables translation and switches the PC to your host. No invitation file or separate ChatGPT sign-in is needed.
 3. Look for **Connected to Main**. Check the device name in your Control Panel.
-4. Open **2 Languages** to choose your reading language and **3 Channels** to adjust automatic translation. If no channels were selected, PartyLingo starts with DM and Party.
+4. Open `/partylingo main` to read translations in PartyLingo. The original FFXIV chat still shows the original messages.
+
+**What gets translated?** Quick setup enables automatic translation of new **DMs, Party, Say and Free Company** messages. These channels use your chosen language, replacing their previous language overrides and original-language exceptions. Selected messages, drafts and recent context pass through your host to OpenAI. To change these settings later, open **2 Languages** or **3 Channels**. The **Read** column controls incoming translation.
 
 **Missing the shortcut?** Check that PartyLingo is enabled and updated to 0.4.0.37 or later in `/xlplugins`. On 0.4.0.31, open `/partylingo` → **1 Connection** → **Enable translation**, click the current **Provider** (usually **ChatGPT**) and select **Link to Host**.
 
