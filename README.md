@@ -1,10 +1,14 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.31** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.37** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
-[Jump to installation](#install) · [Privacy](#privacy)
+[Install PartyLingo](#install) · [Link to Host](#link-to-host) · [Privacy](#privacy)
+
+> **Already installed?** Update PartyLingo in `/xlplugins`. Existing links carry over.
+>
+> **Have a 16-digit code?** Type `/partylingo link`, paste the code and click **Connect**. Only link to a host you control. Your host can read the text you send for translation.
 
 ## ✨ What you can do with PartyLingo
 
@@ -48,7 +52,7 @@ Already installed through this repository? Use the update button in `/xlplugins`
 
 ### 3. Choose your translation provider
 
-Type `/partylingo` and choose a provider.
+For **Link to Host**, skip to [step 4](#link-to-host). For a personal account, open `/partylingo` → **1 Connection**, turn on **Enable translation** and choose a **Provider**.
 
 | Provider | What you need |
 | --- | --- |
@@ -61,17 +65,24 @@ Choose your reading language and channels. Keep **Preview before sending** enabl
 
 > **When translation is off or paused in Control Panel, pressing Enter sends your original text immediately**, even with translation preview enabled. Channels set to **As typed** also send immediately. If the game rejects your input before sending, the draft stays editable. Standalone punctuation like `>` and `<3` is supported. If the host connection is lost without backup, PartyLingo still asks before sending the original.
 
+<a id="link-to-host"></a>
 ### 4. Link to Host (optional)
 
-Use this option only on your own devices with a host you control. Already linked? Your existing connection carries over.
+Already linked? You can keep using the same connection after updating.
 
-1. With your host online, open its private **Control Panel**.
-2. Add a device, give it a unique name and generate a **16-digit code**.
-3. On the other PC, open `/partylingo` and select **Link to Host**.
-4. If you want to change your defaults, select **Customize language and channels**.
-5. Paste the code and click **Connect**. Check that the device appears under the name you chose.
+**On your host**
 
-No invitation file or second approval is required. The host software and credentials are separate from the public download.
+1. Make sure your host is online and open its private **Control Panel**.
+2. Add a device, give it a name you recognize and generate a **16-digit code**.
+
+**On the PC you want to link**
+
+1. Type `/partylingo link` in the game chat. You can also open `/partylingo` and click **Link to Host** at the top of the left sidebar. The shortcut works even when translation is off.
+2. Paste the code into **16 digits** and click **Connect**. This enables translation and switches the PC to your host. No invitation file or separate ChatGPT sign-in is needed.
+3. Look for **Connected to Main**. Check the device name in your Control Panel.
+4. Open **2 Languages** to choose your reading language and **3 Channels** to adjust automatic translation. If no channels were selected, PartyLingo starts with DM and Party.
+
+**Missing the shortcut?** Check that PartyLingo is enabled and updated to 0.4.0.37 or later in `/xlplugins`. On 0.4.0.31, open `/partylingo` → **1 Connection** → **Enable translation**, click the current **Provider** (usually **ChatGPT**) and select **Link to Host**.
 
 > **Keep the code private.** The first device to redeem it gets access. The code works once and expires after five minutes or five incorrect attempts. Generating another code replaces the previous one. Cancel unused codes and block any device you do not recognize.
 
@@ -96,6 +107,7 @@ Backup starts when the relay reports the host offline. It does not bypass a paus
 | Command | Function |
 | --- | --- |
 | `/partylingo` | Open settings |
+| `/partylingo link` | Open Link to Host and enter a pairing code |
 | `/partylingo main` | Open the main chat window |
 | `/partylingo demo` | Test translation without sending anything to players. A connected provider may use a real request. |
 | `/partylingo native` | Restore the original game chat |
