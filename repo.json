@@ -3,7 +3,7 @@
     "Author": "PartyLingo",
     "Name": "PartyLingo",
     "InternalName": "PartyLingo",
-    "AssemblyVersion": "0.4.0.41",
+    "AssemblyVersion": "0.4.0.43",
     "Description": "Channel tabs, private DM inbox and MAGIC translation with ChatGPT, OpenRouter Free, Microsoft Azure Translator or an optional private Link to Host. /partylingo main opens chat. /partylingo native restores the game chat.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -19,13 +19,13 @@
       "messenger",
       "roleplay"
     ],
-    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.41/PartyLingo-0.4.0.41-win-x64.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.41/PartyLingo-0.4.0.41-win-x64.zip",
+    "DownloadLinkInstall": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.43/PartyLingo-0.4.0.43-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.43/PartyLingo-0.4.0.43-win-x64.zip",
     "RepoUrl": "https://github.com/abchecker/PartyLingo",
-    "LastUpdate": 1798737517,
+    "LastUpdate": 1798838609,
     "IsHide": false,
-    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.41/PartyLingo-0.4.0.41-win-x64.zip",
-    "Changelog": "Clearer AI translations for incoming chat and replies. Context distinguishes speakers across worlds and excludes messages marked as undelivered. Linked devices keep their pairing and use the translation instructions on their host.",
+    "DownloadLinkTesting": "https://github.com/abchecker/PartyLingo/releases/download/v0.4.0.43/PartyLingo-0.4.0.43-win-x64.zip",
+    "Changelog": "Screen effects for Dote, Blow Kiss, Blush, Hug, Wave, Laugh and Target. Open Settings > Activity > Screen effects to preview the icons and adjust reach, intensity, duration and hearts. Effects pause in combat by default. Existing device links carry over.",
     "IsTestingExclusive": false
   }
 ]

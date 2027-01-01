@@ -1,6 +1,6 @@
 # 🌍 PartyLingo – Play Together, Speak Freely
 
-**Version 0.4.0.41** · FFXIV · Windows x64 · Dalamud API 15 · English interface
+**Version 0.4.0.43** · FFXIV · Windows x64 · Dalamud API 15 · English interface
 
 PartyLingo translates FFXIV chat as you play. Read messages in your preferred language, write replies in your own words and preview the translation before you send it. You can follow raid instructions in party chat, catch up with your Free Company or stay in character during roleplay without switching windows to copy and paste messages.
 
@@ -12,7 +12,17 @@ PartyLingo translates FFXIV chat as you play. Read messages in your preferred la
 
 > **Have a 16-digit code?** Type `/partylingo link`, choose **Read in**, paste the code and click **Connect**. New DMs, Party, Say and Free Company messages will be translated automatically. Only link to a host you control. Your host can read the text you send for translation.
 
-## What's new in 0.4.0.41
+## What's new in 0.4.0.43
+
+**Screen effects** make it easier to spot a direct emote or a new target while keeping the center of your screen clear. Dote sends floating hearts up the edges, Blow Kiss adds glossy kisses, and Blush adds peach light and cheek marks. Hug, Wave, Laugh and Target each have their own effect. Other directed emotes still use center alerts.
+
+Open **Settings → Activity → Screen effects**, choose an effect and click **Preview effect**. The preview runs locally without sending a message or adding a log entry.
+
+- **Extra reach** moves the glow and icons inward. Start at 7% on a 43-inch screen or try 10% on a 27-inch screen. The setting uses the game window's width.
+- Adjust **Intensity**, **Duration** and **Hearts**. Defaults are 75% intensity, 5 seconds and 12 hearts. Screen effects pause during combat by default.
+- To restore center alerts, uncheck **Use screen edges for supported alerts**. Your sound and activity history settings stay the same.
+
+## How translation uses context
 
 AI translation now asks for clearer grammar in both directions while preserving the speaker's tone, uncertainty and intent. When context is enabled, PartyLingo uses anonymous speaker labels to connect a message to earlier remarks by the same person, even when two players share a name on different worlds. Messages marked as undelivered are excluded from translation context.
 
